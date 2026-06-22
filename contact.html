@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>お問い合わせ | NOISE // DECODE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&family=Noto+Sans+JP:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html"><span>NOISE</span><i>//</i><span>DECODE</span></a>
+      <button class="menu-button" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-menu"><span></span></button>
+    </header>
+    <nav class="site-menu" id="site-menu" aria-label="メインメニュー">
+      <a href="index.html"><span>HOME</span><small>編集トップ</small></a>
+      <a href="articles.html"><span>ARTICLES</span><small>記事一覧ページ</small></a>
+      <a href="about.html"><span>ABOUT</span><small>サイトのプロフィール</small></a>
+    </nav>
+    <main class="media-main">
+      <section class="page-hero page-hero--compact">
+        <p class="kicker">Contact</p>
+        <h1>お問い合わせ</h1>
+        <p>記事へのご意見、取材・広告掲載のご相談、その他のお問い合わせはこちらからお送りください。</p>
+      </section>
+      <div class="single-content contact-content">
+        <p class="contact-form__note">静的プロトタイプのため、フォーム送信は WordPress 本番反映後に有効になります。テスト段階では info@noise-decode.jp 宛にご連絡ください。</p>
+        <form class="contact-form" action="#" method="post">
+          <div class="contact-form__field">
+            <label for="contact-name">お名前</label>
+            <input id="contact-name" name="name" type="text" required>
+          </div>
+          <div class="contact-form__field">
+            <label for="contact-email">メールアドレス</label>
+            <input id="contact-email" name="email" type="email" required>
+          </div>
+          <div class="contact-form__field">
+            <label for="contact-message">お問い合わせ内容</label>
+            <textarea id="contact-message" name="message" rows="8" required></textarea>
+          </div>
+        </form>
+      </div>
+      <footer class="site-footer">
+        <p>NOISE // DECODE</p>
+        <small>Independent reviews for music, movie and gear culture.</small>
+        <nav class="site-footer__legal" aria-label="法務・お問い合わせリンク">
+          <a href="privacy.html">プライバシーポリシー</a>
+          <a href="operator.html">運営者情報</a>
+          <a href="contact.html">お問い合わせ</a>
+        </nav>
+      </footer>
+    </main>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
